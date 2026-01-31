@@ -60,7 +60,7 @@ Ensure the following are installed on your machine:
 1. Clone the GitHub repository:
 
 ```bash
-git clone <YOUR_PUBLIC_GITHUB_REPOSITORY_LINK>
+git clone <https://github.com/NethumPabasara/IT.git>
 cd ITPM
 Install project dependencies:
 
